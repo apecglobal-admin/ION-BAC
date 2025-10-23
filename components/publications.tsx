@@ -10,23 +10,23 @@ import { Card } from "@/components/ui/card"
 const documents = [
   {
     title: "Bản tự công bố sản phẩm",
-    description: "Tài liệu theo Nghị định 15/2018/NĐ-CP chứng nhận an toàn và tiêu chuẩn chất lượng của Vita Plus.",
-    image: "/2.%20BAN%20TU%20CONG%20BO%20SAN%20PHAM_.jpg",
-    file: "/2.%20BAN%20TU%20CONG%20BO%20SAN%20PHAM_.jpg",
+    description: "Tài liệu theo Nghị định 15/2018/NĐ-CP xác nhận tiêu chuẩn an toàn và minh chứng nguồn gốc nguyên liệu.",
+    image: "/2. BAN TU CONG BO SAN PHAM_.jpg",
+    file: "/2. BAN TU CONG BO SAN PHAM_.jpg",
     type: "Chứng nhận",
   },
   {
     title: "Bảng giá máy lọc Vita Plus",
-    description: "Thông tin giá bán, chính sách bảo hành và dịch vụ hậu mãi chính thức của Thiên Hương Biotech.",
-    image: "/B%E1%BA%A3ng%20gi%C3%A1%20m%C3%A1y%20l%E1%BB%8Dc%20n%C6%B0%E1%BB%9Bc%20VITA%20PLUS.png",
-    file: "/B%E1%BA%A3ng%20gi%C3%A1%20m%C3%A1y%20l%E1%BB%8Dc%20n%C6%B0%E1%BB%9Bc%20VITA%20PLUS.png",
+    description: "Tổng hợp thông số kỹ thuật, chính sách bảo hành và minh chứng dịch vụ hậu mãi của Thiên Hương Biotechnology.",
+    image: "/Bảng giá máy lọc nước VITA PLUS.png",
+    file: "/Bảng giá máy lọc nước VITA PLUS.png",
     type: "Tài liệu thương mại",
   },
   {
     title: "Poster Ion Bạc",
-    description: "Tổng quan khoa học về cơ chế ion bạc Ag+ và các chỉ số kiểm nghiệm theo chuẩn quốc tế.",
-    image: "/Ion%20b%E1%BA%A1c%20(2m4%20x%201m65).png",
-    file: "/Ion%20b%E1%BA%A1c%20(2m4%20x%201m65).png",
+    description: "Sơ đồ cơ chế Ag+ kèm dữ liệu kiểm nghiệm hóa lý và vi sinh được cập nhật từ phòng thí nghiệm độc lập.",
+    image: "/Ion bạc (2m4 x 1m65).png",
+    file: "/Ion bạc (2m4 x 1m65).png",
     type: "Infographic",
   },
 ]
