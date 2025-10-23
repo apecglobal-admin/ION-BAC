@@ -7,31 +7,31 @@ import { Card } from "@/components/ui/card"
 
 const phases = [
   {
-    title: "Tiền xử lý sinh học",
+    title: "Tiền xử lý nhiều tầng",
     description:
-      "Nguồn nước đi qua lớp vi khuẩn có lợi được kích hoạt, đánh thức cấu trúc phân tử trước khi đưa vào buồng ion hóa.",
-    image: "/Ion%20bac%2001.png",
+      "Lõi PP và than hoạt tính loại bỏ cặn, clo tự do và hợp chất hữu cơ, tạo nền nước sạch trước khi khử khuẩn.",
+    image: "/Ion bac 01.png",
     accent: "from-blue-500/80 to-cyan-400/70",
   },
   {
-    title: "Điện trường từ hóa",
+    title: "Khử khuẩn bằng bạc ion",
     description:
-      "Buồng cảm ứng đa cực tạo ra điện trường xoắn, tác động lên ion bạc Ag+ giúp phân bố đồng đều và ổn định trong dòng nước.",
-    image: "/Ion%20bac%2002.png",
+      "Ag+ được kiểm soát trong buồng điện phân nhằm ức chế vi sinh vật gây bệnh theo hướng dẫn WHO và QCVN 01:2009/BYT.",
+    image: "/Ion bac 02.png",
     accent: "from-violet-500/80 to-blue-500/70",
   },
   {
     title: "Tái khoáng vi lượng",
     description:
-      "Khoáng tự nhiên được bổ sung chuẩn xác theo tỷ lệ Thiên Hương, cân bằng pH và tăng khả năng hydrat hóa.",
-    image: "/chai%20vitaplus%201.png",
+      "Khoáng canxi, magie và bicarbonate được bổ sung trong giới hạn khuyến nghị, duy trì vị nước tự nhiên và cân bằng điện giải.",
+    image: "/chai vitaplus 1.png",
     accent: "from-emerald-500/80 to-teal-400/70",
   },
   {
-    title: "Ổn định cấu trúc",
+    title: "Đóng kín vô trùng",
     description:
-      "Quá trình làm lạnh mềm kết hợp cộng hưởng từ trường giúp nước giữ được trạng thái giàu năng lượng trong 72 giờ.",
-    image: "/chai%20vitaplus%202.png",
+      "Bình chứa kín và quy trình kiểm tra định kỳ giúp duy trì chất lượng nước đến khi sử dụng.",
+    image: "/chai vitaplus 2.png",
     accent: "from-cyan-500/80 to-blue-400/70",
   },
 ]

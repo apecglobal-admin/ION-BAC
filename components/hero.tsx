@@ -7,9 +7,9 @@ import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 
 const stats = [
-  { label: "Chứng nhận quốc tế", value: "NSF / GMP" },
-  { label: "Nghiên cứu lâm sàng", value: "20+ báo cáo" },
-  { label: "Độ tinh khiết", value: "99.9% Ag+" },
+  { label: "Chuẩn an toàn nước uống", value: "QCVN 01:2009/BYT" },
+  { label: "Giới hạn Ag+", value: "≤ 0.05 mg/L (theo hồ sơ thử nghiệm)" },
+  { label: "Tài liệu đối chiếu", value: "Công bố & kiểm nghiệm độc lập" },
 ]
 
 export default function Hero() {
@@ -31,10 +31,10 @@ export default function Hero() {
 
             <div className="space-y-6">
               <h1 className="text-4xl font-semibold leading-tight text-slate-900 dark:text-white md:text-5xl lg:text-6xl">
-                Nguồn nước thanh khiết được thiết kế tối giản cho không gian sống tinh tế
+                Nguồn nước chuẩn hóa theo dữ liệu kiểm nghiệm độc lập
               </h1>
               <p className="max-w-2xl text-lg text-slate-600 dark:text-slate-300 md:text-xl">
-                Vita Plus kết hợp công nghệ ion bạc Ag+ độc quyền từ Công Ty Cổ Phần Nước Từ Trường Ion Bạc trong một thiết kế thanh lịch, phù hợp với mọi phong cách nội thất và chuẩn hóa trải nghiệm chăm sóc sức khỏe hằng ngày cho gia đình bạn.
+                Vita Plus triển khai chuỗi lọc đa tầng và buồng điện phân bạc ion Ag+ nhằm duy trì nồng độ kim loại trong ngưỡng QCVN 01:2009/BYT; kết quả hóa lý và vi sinh được đối chiếu định kỳ và công bố toàn bộ trong mục tài liệu.
               </p>
             </div>
           </div>
@@ -75,7 +75,7 @@ export default function Hero() {
           <div className="relative w-full max-w-sm overflow-hidden rounded-[32px] border border-slate-200/70 bg-white/80 p-6 shadow-xl shadow-slate-200/40 backdrop-blur-sm dark:border-slate-700 dark:bg-slate-900/60 dark:shadow-slate-900/40">
             <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[24px] border border-slate-200/80 bg-slate-100/70 dark:border-slate-800 dark:bg-slate-950">
               <Image
-                src="/may%20loc%20nuoc%2002.png"
+                src="/may loc nuoc 02.png"
                 alt="Máy lọc nước sinh học Vita Plus"
                 fill
                 priority

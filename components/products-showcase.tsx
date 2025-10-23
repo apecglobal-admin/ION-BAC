@@ -17,21 +17,36 @@ import { Card } from "@/components/ui/card"
 const productSlides = [
   {
     title: "Máy lọc Vita Plus 5 tầng",
-    description: "Thiết kế monolithic với buồng ion hóa kép, tích hợp màn hình cảm biến chất lượng nước thời gian thực.",
-    image: "/may%20loc%20nuoc%2002.png",
-    specs: ["Điện năng 48W", "Công suất 20L/giờ", "Tỷ lệ thu hồi 70%"],
+    description:
+      "Hệ thống 5 lõi kết hợp màng UF và bạc ion Ag+ duy trì các chỉ số hóa lý trong giới hạn QCVN 01:2009/BYT.",
+    image: "/may loc nuoc 02.png",
+    specs: [
+      "Tiền lọc PP - than hoạt tính - UF - Ag+ - tái khoáng",
+      "Lưu lượng phù hợp nhu cầu gia đình 4-6 người",
+      "Nồng độ Ag+ được kiểm soát ≤ 0.05 mg/L",
+    ],
   },
   {
     title: "Bình trữ nước Vita Plus",
-    description: "Bình trữ thông minh giữ cấu trúc nước ổn định 72 giờ, sử dụng vật liệu BPA-Free và lớp phủ nano bạc.",
-    image: "/may%20loc%20nuoc%2001.png",
-    specs: ["Dung tích 10L", "Chức năng làm mát", "Khóa an toàn trẻ em"],
+    description:
+      "Bình trữ kín với vật liệu đạt chuẩn thực phẩm giúp duy trì chất lượng nước và hạn chế tái nhiễm khuẩn.",
+    image: "/may lọc nuoc 01.png",
+    specs: [
+      "Dung tích 10L cho sinh hoạt hằng ngày",
+      "Vật liệu không chứa BPA, dễ vệ sinh",
+      "Van xả và khóa an toàn chống rò rỉ",
+    ],
   },
   {
     title: "Bộ chai Vita Plus",
-    description: "Thiết kế chuẩn y tế, đảm bảo duy trì nồng độ ion bạc và khoáng chất vi lượng trong suốt ngày dài.",
-    image: "/Standee%20chai%20n%c6%b0%e1%bb%9bc%20VITA%20PLUS.png",
-    specs: ["Dung tích 500ml", "Lõi giữ nhiệt", "Chứng nhận FDA"],
+    description:
+      "Chai nước di động giúp mang theo nguồn nước đã xử lý, giữ khoáng và bạc ion ổn định trong ngày dài.",
+    image: "/Standee chai nước VITA PLUS.png",
+    specs: [
+      "Dung tích 500ml tiện dụng",
+      "Vật liệu không chứa BPA, phù hợp tiếp xúc thực phẩm",
+      "Nắp kín hạn chế tái nhiễm khuẩn",
+    ],
   },
 ]
 

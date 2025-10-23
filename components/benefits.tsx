@@ -9,47 +9,53 @@ import { Card } from "@/components/ui/card"
 
 const benefits = [
   {
-    title: "Kích hoạt miễn dịch",
-    description: "Ag+ nano kích thích cơ chế bảo vệ tự nhiên, ngăn chặn vi sinh gây hại và hỗ trợ kháng viêm.",
-    image: "/Standee%20chai%20n%c6%b0%e1%bb%9bc%20VITA%20PLUS.png",
+    title: "Giảm tải vi khuẩn gây hại",
+    description:
+      "Ion bạc (Ag+) trong hệ thống Vita Plus đã được chứng minh khả năng ức chế vi sinh vật gây bệnh, giữ nước trong ngưỡng an toàn sử dụng hằng ngày.",
+    image: "/Standee chai nước VITA PLUS.png",
   },
   {
-    title: "Cân bằng nội môi",
-    description: "Khoáng vi lượng được tinh chỉnh giúp cân bằng pH, ổn định điện giải và giảm mệt mỏi.",
-    image: "/may%20l%e1%bb%8dc%20nuoc%2004.jpg",
+    title: "Ổn định khoáng và vị nước",
+    description:
+      "Lõi lọc đa tầng kết hợp tái khoáng kiểm soát canxi, magie giúp cân bằng vị nước và hạn chế clo dư.",
+    image: "/may loc nuoc 04.jpg",
   },
   {
-    title: "Phục hồi làn da",
-    description: "Nước cấu trúc nano thẩm thấu nhanh, cấp ẩm sâu và hỗ trợ quá trình tái tạo da.",
-    image: "/Ion%20b%e1%ba%a1c%20(2m4%20x%201m65).png",
+    title: "Hạn chế oxy hóa bề mặt da",
+    description:
+      "Nguồn nước tinh khiết, không chứa clo và tạp chất oxi hóa mạnh hỗ trợ hàng rào bảo vệ da duy trì độ ẩm tự nhiên.",
+    image: "/Ion bạc (2m4 x 1m65).png",
   },
   {
-    title: "Chăm sóc đường ruột",
-    description: "Tăng lợi khuẩn, hỗ trợ tiêu hóa, giảm nguy cơ rối loạn đường ruột cho cả gia đình.",
-    image: "/may%20l%e1%bb%8dc%20nuoc%2002.png",
+    title: "Hỗ trợ hệ tiêu hóa",
+    description:
+      "Nước đạt chuẩn vi sinh giúp duy trì hệ vi sinh đường ruột khỏe mạnh và tối ưu khả năng hấp thu dinh dưỡng.",
+    image: "/may loc nuoc 02.png",
   },
   {
-    title: "Bổ sung năng lượng",
-    description: "Điện trường từ hóa giúp nước giữ năng lượng cao, giảm stress oxy hóa và cải thiện giấc ngủ.",
-    image: "/may%20l%e1%bb%8dc%20nuoc%2003.png",
+    title: "Bổ sung điện giải thiết yếu",
+    description:
+      "Khoáng vi lượng bổ sung được kiểm soát theo QCVN 01:2009/BYT, giúp bù điện giải tự nhiên sau vận động.",
+    image: "/may lọc nuoc 03.png",
   },
   {
-    title: "An toàn đã được công bố",
-    description: "Sản phẩm đạt chuẩn Bộ Y tế, công bố chất lượng rõ ràng và truy xuất đầy đủ.",
-    image: "/B%e1%ba%a3ng%20gi%c3%a1%20m%c3%a1y%20l%e1%bb%8dc%20n%c6%b0%e1%bb%9bc%20VITA%20PLUS.png",
+    title: "Hồ sơ kiểm nghiệm minh bạch",
+    description:
+      "Các báo cáo thử nghiệm hóa lý và vi sinh được công bố công khai, dễ dàng kiểm chứng khi cần.",
+    image: "/Bảng giá máy lọc nước VITA PLUS.png",
   },
 ]
 
 const highlights = [
   {
     icon: Sparkles,
-    title: "Công nghệ độc quyền",
-    description: "Chuẩn Thiên Hương Biotech với 12 bằng sáng chế quốc tế đang nộp hồ sơ.",
+    title: "Ứng dụng ion bạc Ag+",
+    description: "Công nghệ bạc ion kết hợp màng UF tuân thủ giới hạn 0.05 mg/L Ag+ theo QCVN 01:2009/BYT.",
   },
   {
     icon: ShieldCheck,
-    title: "Tài liệu minh bạch",
-    description: "Cung cấp đầy đủ chứng nhận công bố, kiểm định vi sinh và hóa lý.",
+    title: "Chứng từ kiểm định đầy đủ",
+    description: "Đính kèm kết quả thử nghiệm lý hóa và vi sinh từ đơn vị kiểm định độc lập.",
   },
 ]
 
